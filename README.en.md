@@ -1,5 +1,8 @@
 # Cabe no Meu Orçamento?
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 [Guide](guia/en/) · [Português](README.md) · [Español](README.es.md) · [Build guide (Portuguese)](PLAYBOOK.md)
 
 ## What it is

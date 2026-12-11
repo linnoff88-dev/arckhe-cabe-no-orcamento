@@ -1,5 +1,8 @@
 # Cabe no Meu Orçamento?
 
+![ARCKHÉ AI](capa/capa.png)
+
+
 [Simulador](kit/) · [Guia PT](guia/) · [EN](guia/en/) · [ES](guia/es/) · [Playbook](PLAYBOOK.md)
 
 ## O que é

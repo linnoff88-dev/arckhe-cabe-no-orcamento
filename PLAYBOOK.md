@@ -30,7 +30,7 @@ editorial/                 Roteiros da série inicial
 
 ## O processo, do início ao fim
 
-1. **⚙️ Obtenha o projeto.** Em uma pasta vazia, rode `git clone https://github.com/inematds/cabe-no-orcamento.git .`.
+1. **⚙️ Obtenha o projeto.** Em uma pasta vazia, rode `git clone https://github.com/linnoff88-dev/arckhe-cabe-no-orcamento.git .`.
 2. **🤖 Entenda o motor.** Abra `kit/calculo.mjs` no seu agente e cole: “Mostre o caminho do custo de um item até a projeção mensal. Preserve os cálculos em centavos e mostre os testes antes de editar.”
 3. **⚙️ Confira.** Rode `node --test kit/tests/*.test.mjs`. Os testes cobrem prazo, horizonte, entrada e falta de caixa.
 4. **⚙️ Rode.** Execute `python3 -m http.server 8000` e abra `http://localhost:8000/kit/`. Clique em **Comparar caminhos** e procure R$ 13.200 e mês 14, além de R$ 6.600 e mês 5 para a primeira etapa.

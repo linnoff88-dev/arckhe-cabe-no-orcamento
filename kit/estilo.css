@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--fundo:#0c0c10;--painel:#16161d;--borda:#41414d;--texto:#f5f5f8;--suave:#c5c5d0;--marca:#facc15;--tinta:#1a1206;--erro:#ffb4a9}
+:root{color-scheme:dark;--fundo:#0c0c10;--painel:#16161d;--borda:#41414d;--texto:#f5f5f8;--suave:#c5c5d0;--marca:#6c67bd;--tinta:#0a0a14;--erro:#ffb4a9}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fundo);color:var(--texto);font:1rem/1.55 Inter,system-ui,sans-serif}
 header,main{width:min(100% - 2rem,64rem);margin:auto}

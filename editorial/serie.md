@@ -12,7 +12,7 @@ Agora vamos à data. Com três mil já guardados e setecentos e cinquenta por m�
 
 Antes de fechar a conta, eu copiaria o pedido do simulador para a IA. Ela pode lembrar de adaptar uma tomada ou revisar a hidráulica. Você confirma o preço e atualiza a lista. O simulador recalcula.
 
-Qual despesa você quer planejar primeiro? O Cabe no Meu Orçamento está grátis no inema ponto club, direto na internet.
+Qual despesa você quer planejar primeiro? O Cabe no Meu Orçamento está grátis no arckhe ponto club, direto na internet.
 
 ## Lives4 · A parcela cabe hoje. E daqui a cinco meses?
 
@@ -24,7 +24,7 @@ Abra o Cabe no Meu Orçamento, informe a proposta e adicione o gasto extra no qu
 
 A IA pode revisar os itens e sugerir quais gastos extras vale testar. Você coloca os valores no simulador e vê o efeito nas contas.
 
-Que mês do seu orçamento merece uma segunda olhada? O Cabe no Meu Orçamento está grátis no inema ponto club, direto na internet.
+Que mês do seu orçamento merece uma segunda olhada? O Cabe no Meu Orçamento está grátis no arckhe ponto club, direto na internet.
 
 ## Lives1 · Juntar, dividir em etapas ou parcelar?
 
@@ -36,4 +36,4 @@ Para ver outra opção, coloque a entrada, os encargos e todas as parcelas da pr
 
 Quer conferir os itens antes de decidir? Copie o pedido para uma IA revisar a lista. Confirme o que ela sugerir e volte para simular.
 
-O que você conseguiria deixar para uma segunda etapa? O Cabe no Meu Orçamento está grátis no inema ponto club, direto na internet.
+O que você conseguiria deixar para uma segunda etapa? O Cabe no Meu Orçamento está grátis no arckhe ponto club, direto na internet.
